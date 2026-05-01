@@ -1,0 +1,6 @@
+Temp/
+Output/
+.vscode/
+__pycache__/
+*.docx
+*.pdf
